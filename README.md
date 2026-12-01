@@ -824,6 +824,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [V0](https://v0.dev/) - Generador de paginas con IA
 - [Clone UI](https://clone-ui.design/) - Generador de elementos web con IA
 - [Ideogram](https://ideogram.ai/login) - Generador IA de imagenes con texto 
+- [ImagineYourBook](https://www.imagineyourbook.com/) - IA que planifica y redacta libros completos (de 5.000 a 120.000 palabras) con portada, en español y otros idiomas, también guías de estudio; exporta a Word, EPUB y Markdown. Prueba de 7 días a $0 (requiere tarjeta).
 
 **[⬆️ Regreso al indice](#indice)**
 ***
