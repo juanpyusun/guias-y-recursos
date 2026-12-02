@@ -851,6 +851,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 *Office, herramientas para el dia a dia y convertidores*
 - [Excel Formulator](https://excelformulator.com/) - Describe una formula y se generara 
 - [Excel Exercises](https://excelexercises.com/) - Curso y ejercicios de Excel 
+- [Nail Excel](https://nailexcel.com/) - Ejercicios de formulas y atajos de Excel en el navegador (en ingles), con una pista para cada error comun; los primeros 10 ejercicios son gratis sin registro 
 - [Tiny Wow](https://tinywow.com/) - Convertidor de archivos y herramientas online 
 - [Convertio](https://convertio.co/es/) - Convertidor de archivos multimedia online 
 - [Save Tweet Videos](https://www.savetweetvid.com/) - Descarga de videos en twitter 
