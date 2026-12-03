@@ -220,6 +220,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Warrior JS](https://warriorjs.com/) - Juego para aprender JS
 - [Nand Game](https://nandgame.com/) - Juego para crear tu propio computador desde los componentes electronicos basicos
 - [Vim Adventures](https://vim-adventures.com/) - Juego para aprender el Editor de codigo VIM
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Juego 3D gratuito en el navegador para aprender física estructural e ingeniería de puentes ferroviarios con 55 niveles, editor y reto diario
 
 ### **Buscadores de libros y articulos**
 *todo lo referente a buscadores de libros, desbloquear de articulos en linea*
