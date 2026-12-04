@@ -619,6 +619,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Squoosh](https://squoosh.app/) - Sitio para disminuir tamaño de imagenes sin perder calidad 
 - [Animated Drawings](https://sketch.metademolab.com/) - Sitio para animar dibujos 
 - [Jitter](https://jitter.video/) - Generador de animaciones 
+- [iArt](https://www.iart.ai/) - Crea motion graphics a partir de un prompt de texto y exporta el video 
 - [InVideo](https://invideo.io/) - Sitio web para edicion y creacion de videos 
 - [InKarnate](https://inkarnate.com/) - Generador de mapas de fantasia 
 - [Th Story Shack](https://thestoryshack.com/es/) - Generador de nombres e historias 
