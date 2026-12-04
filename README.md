@@ -325,6 +325,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Temp Mail API](https://temp-mail.org/en/api) - API para testear flujo de registros de correos temporales
 - [Fake Store API](https://fakestoreapi.com/) - API de datos falsos para un E-commerce
 - [Roboflow](https://universe.roboflow.com/) - Coleccion de Computer Vision datasets y APIS
+- [Free LLM API Hub](https://freellmapihub.com/api/) - API JSON sin autenticación con proveedores de APIs de LLM gratuitas o con créditos de prueba, cada entrada con fecha y fuente
 
 **[⬆️ Regreso al indice](##indice)**
 ***
