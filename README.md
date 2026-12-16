@@ -784,6 +784,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Pictory](https://pictory.ai/) - AI para creacion guion de videos 
 - [videos.social](https://videos.social/?utm_source=juanpyusun-guias-y-recursos&utm_medium=directory&utm_campaign=listing-wave-d) - Convierte blogs, PDFs y prompts en videos faceless editables. Empieza gratis — 1 render incluido. 
 - [Synthesia](https://www.synthesia.io/) - AI para creacion de videos 
+- [Vidmoat](https://vidmoat.com/?utm_source=juanpyusun-guias-y-recursos&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) - Editor de video en el navegador con un agente de IA: describes la edición y la arma en una línea de tiempo editable (subtítulos, color, música y voz). Plan gratuito.
 - [Fras](https://www.frase.io/) - AI optimizacion para SEO 
 - [Warmbox](https://www.warmbox.ai/) - AI email marketing 
 - [Genei](https://www.genei.io/) - AI resumen y buqueda de textos 
