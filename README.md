@@ -327,6 +327,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Fake Store API](https://fakestoreapi.com/) - API de datos falsos para un E-commerce
 - [Roboflow](https://universe.roboflow.com/) - Coleccion de Computer Vision datasets y APIS
 - [Free LLM API Hub](https://freellmapihub.com/api/) - API JSON sin autenticación con proveedores de APIs de LLM gratuitas o con créditos de prueba, cada entrada con fecha y fuente
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - API REST OpenAPI 3.1 pública sin autenticación ni API key (CORS `*`), servidor MCP remoto (`https://healthvietnam.com/mcp`), 5 Agent Skills, 16 calculadoras clínicas gratuitas (41 en web / 37 vía MCP) y directorio en 15 idiomas
 
 **[⬆️ Regreso al indice](##indice)**
 ***
