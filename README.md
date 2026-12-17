@@ -626,6 +626,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Jitter](https://jitter.video/) - Generador de animaciones 
 - [iArt](https://www.iart.ai/) - Crea motion graphics a partir de un prompt de texto y exporta el video 
 - [InVideo](https://invideo.io/) - Sitio web para edicion y creacion de videos 
+- [SpokesX](https://www.spokesx.com/) - Espacio de trabajo con IA para crear videos con portavoces virtuales y prompts, con 7 utilidades gratuitas sin registro en /tools 
 - [Magic Hour](https://magichour.ai/) - Plataforma web de creacion y edicion de video, imagen y audio con IA, con nivel gratuito y API para desarrolladores
 - [InKarnate](https://inkarnate.com/) - Generador de mapas de fantasia 
 - [Th Story Shack](https://thestoryshack.com/es/) - Generador de nombres e historias 
