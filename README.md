@@ -88,6 +88,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [DIA](http://dia-installer.de/index.html.es) - Software para dibujar diagramas estructurados
 - [Dev Toys](https://devtoys.app/) - App para distintas herramientas Dev de windows
 - [Bcrypt Generator](https://bcrypt-generator.com/) - Encriptador y desencriptador Bcrypt
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) - Lista curada de herramientas de desarrollo que sirven para cualquier lenguaje: línea de comandos, Git, clientes de API, bases de datos y contenedores
 
 ### **Bootcamps, cursos online gratuitos y de pago**
 *Sitios con cursos varios y recursos para el aprendizaje de programacion y desarrollo de software*
