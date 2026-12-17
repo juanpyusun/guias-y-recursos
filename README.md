@@ -1,5 +1,5 @@
 # **Coleccion de recursos y paginas**
-Este repositorio alberga una extensa colección de enlaces que conectan con cursos, herramientas y recursos cuidadosamente seleccionados, abarcando una diversa gama de intereses que incluyen desde lenguajes de programación hasta editores de imágenes y herramientas de inteligencia artificial. Ya sea que su objetivo sea ampliar sus habilidades técnicas, mejorar sus creaciones multimedia o adentrarse en el emocionante mundo de la inteligencia artificial, encontrará aquí una amplia variedad de recursos que serán de gran utilidad en su viaje. Le invitamos a explorar esta valiosa biblioteca digital y descubrir todo lo que el vasto mundo del conocimiento tiene para ofrecer. :book: :computer: :artificial_satellite:"
+Este repositorio alberga una extensa colección de enlaces que conectan con cursos, herramientas y recursos cuidadosamente seleccionados, abarcando una diversa gama de intereses que incluyen desde lenguajes de programación hasta editores de imágenes y herramientas de inteligencia artificial. Ya sea que su objetivo sea ampliar sus habilidades técnicas, mejorar sus creaciones multimedia o adentrarse en el emocionante mundo de la inteligencia artificial, encontrará aquí una amplia variedad de recursos que serán de gran utilidad en su viaje. Le invitamos a explorar esta valiosa biblioteca digital y descubrir todo lo que el vasto mundo del conocimiento tiene para ofrecer.
 
 ## **Indice**
 - [**Coleccion de recursos y paginas**](#coleccion-de-recursos-y-paginas)
@@ -837,6 +837,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Clone UI](https://clone-ui.design/) - Generador de elementos web con IA
 - [Ideogram](https://ideogram.ai/login) - Generador IA de imagenes con texto 
 - [ImagineYourBook](https://www.imagineyourbook.com/) - IA que planifica y redacta libros completos (de 5.000 a 120.000 palabras) con portada, en español y otros idiomas, también guías de estudio; exporta a Word, EPUB y Markdown. Prueba de 7 días a $0 (requiere tarjeta).
+- [Because of AI](https://becauseofai.org/) - Web que recopila todos los logros alcanzados "Gracias a la ia" en distintos campos del conocimiento y labor humano
 
 **[⬆️ Regreso al indice](#indice)**
 ***
