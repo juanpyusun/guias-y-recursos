@@ -837,7 +837,8 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [V0](https://v0.dev/) - Generador de paginas con IA
 - [Clone UI](https://clone-ui.design/) - Generador de elementos web con IA
 - [Ideogram](https://ideogram.ai/login) - Generador IA de imagenes con texto 
-- [ImagineYourBook](https://www.imagineyourbook.com/) - IA que planifica y redacta libros completos (de 5.000 a 120.000 palabras) con portada, en español y otros idiomas, también guías de estudio; exporta a Word, EPUB y Markdown. Prueba de 7 días a $0 (requiere tarjeta).
+- [ImagineYourBook](https://www.imagineyourbook.com/) - IA que planifica y redacta libros
+- [QCode](https://qcode.cc) - Servicio de API independiente compatible con Anthropic Messages y OpenAI para herramientas de programacion con IA como Claude Code, Codex CLI, Cursor y Cline (planes personales desde $9 / 30 dias y paquetes por uso desde $4 / 7 dias) completos (de 5.000 a 120.000 palabras) con portada, en español y otros idiomas, también guías de estudio; exporta a Word, EPUB y Markdown. Prueba de 7 días a $0 (requiere tarjeta).
 - [Because of AI](https://becauseofai.org/) - Web que recopila todos los logros alcanzados "Gracias a la ia" en distintos campos del conocimiento y labor humano
 
 **[⬆️ Regreso al indice](#indice)**
