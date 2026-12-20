@@ -761,6 +761,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Excalidraw](https://excalidraw.com/) - Tablero virtual
 - [Idroo](https://app.idroo.com/) - Tablero virtual
 - [Regex Vis](https://regex-vis.com/) - Visualizador de sentencia ReGex
+- [Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) - Calculadora gratuita y sin registro para modelar la vida media de la cafeína (curvas EFSA de 2 h, 4 h y 8 h) y la hora límite antes de dormir para 31 cafés, matcha y tés japoneses
 
 **[⬆️ Regreso al indice](#indice)**
 ***
