@@ -694,6 +694,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Koyeb](https://www.koyeb.com/)
 - [Firebase](https://firebase.google.com/)
 - [Fleek](https://fleek.co/)
+- [PepeHost](https://pepehost.eu/en/) - Hosting de servidores Minecraft (Java y Bedrock) en Alemania y Polonia, con panel Pterodactyl y prueba gratis de 7 días. Código PEPEHOST10 = +10% de saldo en cada recarga
 
 **[⬆️ Regreso al indice](#indice)**
 ***
