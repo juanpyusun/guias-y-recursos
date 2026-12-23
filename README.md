@@ -745,6 +745,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Busy Simulator](https://busysimulator.com/) - Generador de sonidos de aplicaciones para simular estar ocupado
 - [Shortwave](http://websdr.ewi.utwente.nl:8901/) - Explorador de ondas de radio
 - [DNS Leak test](https://www.dnsleaktest.com/) - Prueba a VPN sobre posibles fugas de trafico
+- [Test de fuga de DNS AnonymFlow](https://www.anonymflow.com/es/herramientas/prueba-fuga-dns) - Lista los resolutores DNS que responden a tus consultas, con su país y operador, para ver si tu VPN filtra el DNS
 - [What 3 woords](https://what3words.com/) - Proyecto que divide el mapa en cuadros 3mx3m y cada bloque se identifica con 3 palabras en español
 - [Get Data Recovery](https://www.runtime.org/data-recovery-software.htm) - Herramienta de pago para recuperar datos eliminados
 - [Test Disk](https://www.cgsecurity.org/wiki/TestDisk_Descargar) - Herramienta gratuita para recuperar datos eliminados
