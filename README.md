@@ -550,7 +550,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 
 ### **Banco de multimedia**
 - [Visual Hunt](https://visualhunt.com/) - Stock y buscador de imagenes 
-- [Unplash](https://unsplash.com/es) - Stock de imagenes 
+- [Unplash](https://unsplash.com/es) - Stock de imagenes opensource, las atribuciones a los autores es opcional
 - [Unraw](https://undraw.co/) - Stock de ilustraciones 
 - [StockSnap](https://stocksnap.io/) - Stock de imagenes 
 - [Public Domain Archive](https://www.publicdomainarchive.com/) - Stock de imagenes antiguas 
