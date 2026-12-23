@@ -630,6 +630,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [SpokesX](https://www.spokesx.com/) - Espacio de trabajo con IA para crear videos con portavoces virtuales y prompts, con 7 utilidades gratuitas sin registro en /tools 
 - [Magic Hour](https://magichour.ai/) - Plataforma web de creacion y edicion de video, imagen y audio con IA, con nivel gratuito y API para desarrolladores
 - [InKarnate](https://inkarnate.com/) - Generador de mapas de fantasia 
+- [Quarry](https://thestoryshack.com/es/writer/fantasy-map-maker/) - Crea mapas de fantasía y vincula los lugares con las notas de tu campaña.
 - [Th Story Shack](https://thestoryshack.com/es/) - Generador de nombres e historias 
 - [Fantasy Name](https://www.fantasynamegenerators.com/) - Generador nombres de fantasia 
 - [Loreteller](https://loreteller.notion.site/loreteller/Loreteller-31be2801a5db417598a73eb5b2908ecc) - Recursos creacion de personajes
