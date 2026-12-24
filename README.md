@@ -816,6 +816,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Runayml](https://runwayml.com/) - AI para editar videos 
 - [Speechelo](https://speechelo.com/) - AI generador de audio a partir de texto 
 - [Fake You](https://fakeyou.com/) - AI generador de audio a partir de texto *(recomendado: "narrador pelis antiguas")* 
+- [AudioSmith](https://actnow.dev/audiosmith) - App gratuita y de código abierto para Mac (Apple silicon) que genera y clona voces y dobla videos con modelos locales; interfaz en español
 - [Timely App](https://timelyapp.com/) - AI para gestionar tiempos 
 - [Stockai](https://www.stockai.com/) - AI Coleccion de imagenes 
 - [alphafold](https://alphafold.ebi.ac.uk/) - AI estructuras de proteinas
