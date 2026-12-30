@@ -355,6 +355,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Beginners Guide](https://developers.redhat.com/articles/2023/08/02/beginners-guide-git-version-control) - Articulo guia basica sobre git
 - [Git Sim](https://github.com/initialcommit-com/git-sim) - Simulador visual de comandos git
 - [Plantillas Readme](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates)
+- [Zipline](https://zipline.fast) - Maquinas Linux alojadas para ejecutar los jobs de GitHub Actions, con 12.000 minutos de vCPU gratis al mes
 
 **[⬆️ Regreso al indice](#indice)**
 ***
