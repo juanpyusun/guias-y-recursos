@@ -666,6 +666,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Blacklight](https://themarkup.org/series/blacklight) - Inspector de privacidad
 - [Web Check](https://web-check.xyz/) - Inspector de paginas web sobre seguridad, rendimiento y otros
 - [Agent QA](https://github.com/vostride/agent-qa) - Herramienta de QA con código fuente disponible para escribir y ejecutar pruebas web y móviles en lenguaje natural
+- [7 herramientas de monitoreo web y visual, comparadas](https://www.12hpy.com/es/blog/uptime-and-visual-monitoring-tools?utm_source=guias-y-recursos&utm_medium=github&utm_campaign=world-es) - Comparativa de siete herramientas que revisan la disponibilidad y comparan capturas, con precios para 20, 50 y 100 sitios. La publica 12happy, una de las siete
 
 ### **Hosting y dominios**
 *sitios web para el despliegue de servicios web con microservicios gratuitos limitados y de pago*
