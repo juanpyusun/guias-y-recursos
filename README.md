@@ -864,6 +864,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Turing](https://www.turing.com/)
 - [Working Nomads](https://www.workingnomads.com/jobs)
 - [Remote Rocketship](https://www.remoterocketship.com/)
+- [Cómo hacer un CV apto ATS](https://cv.piezalabs.com/como-hacer-un-cv-ats/) - Guia gratuita y sin registro para armar un CV que los sistemas de seleccion puedan leer, con un ejemplo revisado contra un aviso y una prueba casera para comprobar el PDF
 
 **[⬆️ Regreso al indice](#indice)**
 ***
