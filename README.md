@@ -735,6 +735,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Power Automate](https://powerautomate.microsoft.com/es-es/) - Automatizacion de servicios de Microsoft 
 - [Zapier](https://zapier.com/) - Automatizacion de servicios empresariales 
 - [Temp Mail](https://temp-mail.org/) - Servicio de correo temporal 
+- [JLPT Read](https://jlptread.com/es) - Lectura graduada de japonés (JLPT N5–N1) sin anuncios y 6 herramientas gratuitas sin registro (furigana, trazos kanji, fichas PDF)
 - [CryptPad](https://cryptpad.fr/) - Servicio encriptado de almacenamiento de archivos 
 - [Speedwrite](https://speedwrite.com/) - Generadores de texto 
 - [Descript](https://www.descript.com/overdub) - Text-to-speech model of your voice 
