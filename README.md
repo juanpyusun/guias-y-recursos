@@ -697,6 +697,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Firebase](https://firebase.google.com/)
 - [Fleek](https://fleek.co/)
 - [PepeHost](https://pepehost.eu/en/) - Hosting de servidores Minecraft (Java y Bedrock) en Alemania y Polonia, con panel Pterodactyl y prueba gratis de 7 días. Código PEPEHOST10 = +10% de saldo en cada recarga
+- [Simafri VPS for Students](https://www.simafri.com/es/vps-gratis-para-estudiantes/) - VPS gratis durante 10 meses (1 vCPU, 2 GB de RAM, 20 GB NVMe, acceso root por SSH) para estudiantes de centros que colaboran con la Fondation Simafri
 
 **[⬆️ Regreso al indice](#indice)**
 ***
