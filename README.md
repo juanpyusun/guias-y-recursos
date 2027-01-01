@@ -488,6 +488,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Balsamiq](https://balsamiq.com/) - Software para diseñar interfaces de usuario
 - [Marvel APP](https://marvelapp.com/) - Sitio para diseño de interfaces
 - [What Unit](https://whatunit.com/) - Diagrama guia para saber cuando escoger ciertas unidades de medidas CSS
+- [Refto Explore](https://refto.one/explore) - Galería de sitios web reales para buscar referencias de diseño por categoría, estilo y tema (en inglés)
 
 ### **Herramientas CSS**
 - [Ui Buttons](https://ui-buttons.web.app/) - Generador de diseño de botones 
