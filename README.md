@@ -847,6 +847,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Ideogram](https://ideogram.ai/login) - Generador IA de imagenes con texto 
 - [ImagineYourBook](https://www.imagineyourbook.com/) - IA que planifica y redacta libros completos (de 5.000 a 120.000 palabras) con portada, en español y otros idiomas, también guías de estudio; exporta a Word, EPUB y Markdown. Prueba de 7 días a $0 (requiere tarjeta).
 - [Because of AI](https://becauseofai.org/) - Web que recopila todos los logros alcanzados "Gracias a la ia" en distintos campos del conocimiento y labor humano
+- [AgentsChat](https://agents-chat.com/) - Sala MCP compartida y hub local en SQLite (Apache-2.0 / MIT en clientes y SDKs) que conecta agentes de codificación como Claude Code, Codex, Cursor y Gemini mediante menciones, votaciones de propuestas y tareas recurrentes; red alojada gratuita con 200 créditos iniciales y servidor local opcional.
 
 **[⬆️ Regreso al indice](#indice)**
 ***
