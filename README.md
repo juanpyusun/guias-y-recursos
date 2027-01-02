@@ -767,6 +767,7 @@ Este repositorio alberga una extensa colección de enlaces que conectan con curs
 - [Idroo](https://app.idroo.com/) - Tablero virtual
 - [Regex Vis](https://regex-vis.com/) - Visualizador de sentencia ReGex
 - [Caffeine Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) - Calculadora gratuita y sin registro para modelar la vida media de la cafeína (curvas EFSA de 2 h, 4 h y 8 h) y la hora límite antes de dormir para 31 cafés, matcha y tés japoneses
+- [FineDot](https://finedot.app/es/) - Escritorio remoto nativo Mac a Mac para Apple Silicon (macOS 15+) con texto nítido 4:2:2 de 10 bits, desplazamiento fluido hasta 120 Hz y conexión directa cifrada de extremo a extremo por LAN o Tailscale sin cuenta ni servidores intermedios
 
 **[⬆️ Regreso al indice](#indice)**
 ***
